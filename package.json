@@ -1,0 +1,14 @@
+{
+  "name": "corroborate",
+  "version": "1.0.0",
+  "description": "Deterministic evidence-corroboration engine for open-source claims",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
